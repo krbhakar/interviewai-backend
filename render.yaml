@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: interviewai-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: EMAIL_USER
+        sync: false
+      - key: EMAIL_PASS
+        sync: false
+      - key: FRONTEND_URL
+        value: https://krbhakar.github.io
+      - key: NODE_ENV
+        value: production
